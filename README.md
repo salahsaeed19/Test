@@ -19,7 +19,8 @@ A comprehensive task management application developed with Django, intended to h
 - **Admin Interface**: Django Admin
 - **Python Version**: Python 3.12.6
 
-## Project Structure
+## 
+Project Structure
 
 ```
 task_manager/
@@ -40,7 +41,8 @@ task_manager/
 └── db.sqlite3
 ```
 
-## Getting Started
+## 
+Getting Started
 
 Follow these steps to set up the project on your local machine:
 
