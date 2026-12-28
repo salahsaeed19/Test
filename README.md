@@ -46,7 +46,8 @@ task_manager/
 └── db.sqlite3
 ```
 
-## Getting Started
+## 
+Getting Started
 
 Follow these steps to set up the project on your local machine:
 
